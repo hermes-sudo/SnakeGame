@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SnakeName - 贪吃蛇</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 id="title">SnakeName</h1>
+      <div class="scores">
+        <div class="score-box">
+          <span class="label">分数</span>
+          <span class="value" id="score">0</span>
+        </div>
+        <div class="score-box">
+          <span class="label">最高分</span>
+          <span class="value" id="bestScore">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="board" id="boardWrap">
+      <canvas id="board" width="400" height="400"></canvas>
+
+      <div class="overlay" id="overlay">
+        <div class="overlay-content" id="overlayContent">
+          <h2 id="overlayTitle">SnakeName</h2>
+          <p id="overlayText">点击开始 / 按方向键开始</p>
+          <button class="start-btn" id="startBtn">开始游戏</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="ctrl-row">
+        <button class="ctrl-btn" data-dir="up" aria-label="上">▲</button>
+      </div>
+      <div class="ctrl-row">
+        <button class="ctrl-btn" data-dir="left" aria-label="左">◀</button>
+        <button class="ctrl-btn" data-dir="down" aria-label="下">▼</button>
+        <button class="ctrl-btn" data-dir="right" aria-label="右">▶</button>
+      </div>
+    </div>
+
+    <p class="hint">电脑：方向键 / WASD 控制　手机：滑动屏幕或点击方向键</p>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

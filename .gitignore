@@ -1,0 +1,16 @@
+# 操作系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log
+
+# 依赖（如有）
+node_modules/
+package-lock.json
+yarn.lock
+
+# 本地环境变量
+.env
+.env.local
